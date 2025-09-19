@@ -1,0 +1,515 @@
+pizza_name,pizza_ingredients,quantity_needed_grams
+The Barbecue Chicken Pizza,Barbecued Chicken,760.0
+The Barbecue Chicken Pizza,Red Peppers,285.0
+The Barbecue Chicken Pizza,Green Peppers,380.0
+The Barbecue Chicken Pizza,Tomatoes,570.0
+The Barbecue Chicken Pizza,Red Onions,1140.0
+The Barbecue Chicken Pizza,Barbecue Sauce,285.0
+The Barbecue Chicken Pizza,Barbecued Chicken,570.0
+The Barbecue Chicken Pizza,Red Peppers,190.0
+The Barbecue Chicken Pizza,Green Peppers,285.0
+The Barbecue Chicken Pizza,Tomatoes,380.0
+The Barbecue Chicken Pizza,Red Onions,760.0
+The Barbecue Chicken Pizza,Barbecue Sauce,190.0
+The Barbecue Chicken Pizza,Barbecued Chicken,180.0
+The Barbecue Chicken Pizza,Red Peppers,45.0
+The Barbecue Chicken Pizza,Green Peppers,180.0
+The Barbecue Chicken Pizza,Tomatoes,90.0
+The Barbecue Chicken Pizza,Red Onions,180.0
+The Barbecue Chicken Pizza,Barbecue Sauce,45.0
+The Big Meat Pizza,Bacon,5550.0
+The Big Meat Pizza,Pepperoni,1850.0
+The Big Meat Pizza,Italian Sausage,370.0
+The Big Meat Pizza,Chorizo Sausage,1850.0
+The Brie Carre Pizza,Brie Carre Cheese,300.0
+The Brie Carre Pizza,Prosciutto,300.0
+The Brie Carre Pizza,Pears,100.0
+The Brie Carre Pizza,Thyme,50.0
+The Brie Carre Pizza,Garlic,50.0
+The Calabrese Pizza,?duja Salami,300.0
+The Calabrese Pizza,Pancetta,450.0
+The Calabrese Pizza,Tomatoes,150.0
+The Calabrese Pizza,Red Onions,300.0
+The Calabrese Pizza,Friggitello Peppers,75.0
+The Calabrese Pizza,Garlic,75.0
+The Calabrese Pizza,?duja Salami,440.0
+The Calabrese Pizza,Pancetta,660.0
+The Calabrese Pizza,Tomatoes,220.0
+The Calabrese Pizza,Red Onions,440.0
+The Calabrese Pizza,Friggitello Peppers,110.0
+The Calabrese Pizza,Garlic,110.0
+The Calabrese Pizza,?duja Salami,40.0
+The Calabrese Pizza,Pancetta,60.0
+The Calabrese Pizza,Tomatoes,20.0
+The Calabrese Pizza,Red Onions,40.0
+The Calabrese Pizza,Friggitello Peppers,10.0
+The Calabrese Pizza,Garlic,10.0
+The California Chicken Pizza,Chicken,2700.0
+The California Chicken Pizza,Artichokes,360.0
+The California Chicken Pizza,Spinach,810.0
+The California Chicken Pizza,Garlic,270.0
+The California Chicken Pizza,Jalapeno Peppers,270.0
+The California Chicken Pizza,Fontina Cheese,540.0
+The California Chicken Pizza,Gouda Cheese,540.0
+The California Chicken Pizza,Chicken,1900.0
+The California Chicken Pizza,Artichokes,285.0
+The California Chicken Pizza,Spinach,570.0
+The California Chicken Pizza,Garlic,190.0
+The California Chicken Pizza,Jalapeno Peppers,190.0
+The California Chicken Pizza,Fontina Cheese,380.0
+The California Chicken Pizza,Gouda Cheese,380.0
+The California Chicken Pizza,Chicken,500.0
+The California Chicken Pizza,Artichokes,100.0
+The California Chicken Pizza,Spinach,150.0
+The California Chicken Pizza,Garlic,50.0
+The California Chicken Pizza,Jalapeno Peppers,50.0
+The California Chicken Pizza,Fontina Cheese,100.0
+The California Chicken Pizza,Gouda Cheese,100.0
+The Chicken Alfredo Pizza,Chicken,600.0
+The Chicken Alfredo Pizza,Red Onions,240.0
+The Chicken Alfredo Pizza,Red Peppers,60.0
+The Chicken Alfredo Pizza,Mushrooms,240.0
+The Chicken Alfredo Pizza,Asiago Cheese,120.0
+The Chicken Alfredo Pizza,Alfredo Sauce,80.0
+The Chicken Alfredo Pizza,Chicken,1400.0
+The Chicken Alfredo Pizza,Red Onions,560.0
+The Chicken Alfredo Pizza,Red Peppers,140.0
+The Chicken Alfredo Pizza,Mushrooms,560.0
+The Chicken Alfredo Pizza,Asiago Cheese,280.0
+The Chicken Alfredo Pizza,Alfredo Sauce,210.0
+The Chicken Alfredo Pizza,Chicken,100.0
+The Chicken Alfredo Pizza,Red Onions,40.0
+The Chicken Alfredo Pizza,Red Peppers,10.0
+The Chicken Alfredo Pizza,Mushrooms,40.0
+The Chicken Alfredo Pizza,Asiago Cheese,20.0
+The Chicken Alfredo Pizza,Alfredo Sauce,20.0
+The Chicken Pesto Pizza,Chicken,1200.0
+The Chicken Pesto Pizza,Tomatoes,240.0
+The Chicken Pesto Pizza,Red Peppers,120.0
+The Chicken Pesto Pizza,Spinach,360.0
+The Chicken Pesto Pizza,Garlic,120.0
+The Chicken Pesto Pizza,Pesto Sauce,240.0
+The Chicken Pesto Pizza,Chicken,500.0
+The Chicken Pesto Pizza,Tomatoes,100.0
+The Chicken Pesto Pizza,Red Peppers,50.0
+The Chicken Pesto Pizza,Spinach,150.0
+The Chicken Pesto Pizza,Garlic,50.0
+The Chicken Pesto Pizza,Pesto Sauce,100.0
+The Chicken Pesto Pizza,Chicken,300.0
+The Chicken Pesto Pizza,Tomatoes,60.0
+The Chicken Pesto Pizza,Red Peppers,30.0
+The Chicken Pesto Pizza,Spinach,90.0
+The Chicken Pesto Pizza,Garlic,30.0
+The Chicken Pesto Pizza,Pesto Sauce,60.0
+The Classic Deluxe Pizza,Pepperoni,540.0
+The Classic Deluxe Pizza,Mushrooms,540.0
+The Classic Deluxe Pizza,Red Onions,540.0
+The Classic Deluxe Pizza,Red Peppers,135.0
+The Classic Deluxe Pizza,Bacon,1080.0
+The Classic Deluxe Pizza,Pepperoni,920.0
+The Classic Deluxe Pizza,Mushrooms,920.0
+The Classic Deluxe Pizza,Red Onions,920.0
+The Classic Deluxe Pizza,Red Peppers,230.0
+The Classic Deluxe Pizza,Bacon,2300.0
+The Classic Deluxe Pizza,Pepperoni,320.0
+The Classic Deluxe Pizza,Mushrooms,320.0
+The Classic Deluxe Pizza,Red Onions,320.0
+The Classic Deluxe Pizza,Red Peppers,80.0
+The Classic Deluxe Pizza,Bacon,800.0
+The Five Cheese Pizza,Mozzarella Cheese,840.0
+The Five Cheese Pizza,Provolone Cheese,840.0
+The Five Cheese Pizza,Smoked Gouda Cheese,840.0
+The Five Cheese Pizza,Romano Cheese,840.0
+The Five Cheese Pizza,Blue Cheese,840.0
+The Five Cheese Pizza,Garlic,420.0
+The Four Cheese Pizza,Ricotta Cheese,1300.0
+The Four Cheese Pizza,Gorgonzola Piccante Cheese,1040.0
+The Four Cheese Pizza,Mozzarella Cheese,520.0
+The Four Cheese Pizza,Parmigiano Reggiano Cheese,2340.0
+The Four Cheese Pizza,Garlic,390.0
+The Four Cheese Pizza,Ricotta Cheese,275.0
+The Four Cheese Pizza,Gorgonzola Piccante Cheese,220.0
+The Four Cheese Pizza,Mozzarella Cheese,110.0
+The Four Cheese Pizza,Parmigiano Reggiano Cheese,660.0
+The Four Cheese Pizza,Garlic,110.0
+The Green Garden Pizza,Spinach,90.0
+The Green Garden Pizza,Mushrooms,120.0
+The Green Garden Pizza,Tomatoes,60.0
+The Green Garden Pizza,Green Olives,30.0
+The Green Garden Pizza,Feta Cheese,80.0
+The Green Garden Pizza,Spinach,180.0
+The Green Garden Pizza,Mushrooms,240.0
+The Green Garden Pizza,Tomatoes,120.0
+The Green Garden Pizza,Green Olives,60.0
+The Green Garden Pizza,Feta Cheese,120.0
+The Green Garden Pizza,Spinach,180.0
+The Green Garden Pizza,Mushrooms,240.0
+The Green Garden Pizza,Tomatoes,120.0
+The Green Garden Pizza,Green Olives,60.0
+The Green Garden Pizza,Feta Cheese,120.0
+The Hawaiian Pizza,Pineapple,810.0
+The Hawaiian Pizza,Mozzarella Cheese,540.0
+The Hawaiian Pizza,Pineapple,270.0
+The Hawaiian Pizza,Mozzarella Cheese,180.0
+The Hawaiian Pizza,Pineapple,300.0
+The Hawaiian Pizza,Mozzarella Cheese,200.0
+The Italian Capocollo Pizza,Capocollo,2100.0
+The Italian Capocollo Pizza,Red Peppers,210.0
+The Italian Capocollo Pizza,Tomatoes,420.0
+The Italian Capocollo Pizza,Goat Cheese,840.0
+The Italian Capocollo Pizza,Garlic,210.0
+The Italian Capocollo Pizza,Oregano,210.0
+The Italian Capocollo Pizza,Capocollo,800.0
+The Italian Capocollo Pizza,Red Peppers,80.0
+The Italian Capocollo Pizza,Tomatoes,160.0
+The Italian Capocollo Pizza,Goat Cheese,320.0
+The Italian Capocollo Pizza,Garlic,80.0
+The Italian Capocollo Pizza,Oregano,80.0
+The Italian Capocollo Pizza,Capocollo,300.0
+The Italian Capocollo Pizza,Red Peppers,30.0
+The Italian Capocollo Pizza,Tomatoes,60.0
+The Italian Capocollo Pizza,Goat Cheese,120.0
+The Italian Capocollo Pizza,Garlic,30.0
+The Italian Capocollo Pizza,Oregano,30.0
+The Italian Supreme Pizza,Calabrese Salami,2250.0
+The Italian Supreme Pizza,Capocollo,2250.0
+The Italian Supreme Pizza,Tomatoes,450.0
+The Italian Supreme Pizza,Red Onions,900.0
+The Italian Supreme Pizza,Green Olives,225.0
+The Italian Supreme Pizza,Garlic,225.0
+The Italian Supreme Pizza,Calabrese Salami,1800.0
+The Italian Supreme Pizza,Capocollo,1800.0
+The Italian Supreme Pizza,Tomatoes,360.0
+The Italian Supreme Pizza,Red Onions,720.0
+The Italian Supreme Pizza,Green Olives,180.0
+The Italian Supreme Pizza,Garlic,180.0
+The Italian Supreme Pizza,Calabrese Salami,200.0
+The Italian Supreme Pizza,Capocollo,200.0
+The Italian Supreme Pizza,Tomatoes,40.0
+The Italian Supreme Pizza,Red Onions,80.0
+The Italian Supreme Pizza,Green Olives,20.0
+The Italian Supreme Pizza,Garlic,20.0
+The Italian Vegetables Pizza,Eggplant,240.0
+The Italian Vegetables Pizza,Artichokes,80.0
+The Italian Vegetables Pizza,Tomatoes,120.0
+The Italian Vegetables Pizza,Zucchini,120.0
+The Italian Vegetables Pizza,Red Peppers,60.0
+The Italian Vegetables Pizza,Garlic,60.0
+The Italian Vegetables Pizza,Pesto Sauce,120.0
+The Italian Vegetables Pizza,Eggplant,400.0
+The Italian Vegetables Pizza,Artichokes,150.0
+The Italian Vegetables Pizza,Tomatoes,200.0
+The Italian Vegetables Pizza,Zucchini,200.0
+The Italian Vegetables Pizza,Red Peppers,100.0
+The Italian Vegetables Pizza,Garlic,100.0
+The Italian Vegetables Pizza,Pesto Sauce,200.0
+The Italian Vegetables Pizza,Eggplant,120.0
+The Italian Vegetables Pizza,Artichokes,60.0
+The Italian Vegetables Pizza,Tomatoes,60.0
+The Italian Vegetables Pizza,Zucchini,60.0
+The Italian Vegetables Pizza,Red Peppers,30.0
+The Italian Vegetables Pizza,Garlic,30.0
+The Italian Vegetables Pizza,Pesto Sauce,60.0
+The Mediterranean Pizza,Spinach,315.0
+The Mediterranean Pizza,Artichokes,140.0
+The Mediterranean Pizza,Kalamata Olives,105.0
+The Mediterranean Pizza,Sun-dried Tomatoes,105.0
+The Mediterranean Pizza,Feta Cheese,280.0
+The Mediterranean Pizza,Plum Tomatoes,420.0
+The Mediterranean Pizza,Red Onions,420.0
+The Mediterranean Pizza,Spinach,150.0
+The Mediterranean Pizza,Artichokes,75.0
+The Mediterranean Pizza,Kalamata Olives,50.0
+The Mediterranean Pizza,Sun-dried Tomatoes,50.0
+The Mediterranean Pizza,Feta Cheese,100.0
+The Mediterranean Pizza,Plum Tomatoes,200.0
+The Mediterranean Pizza,Red Onions,200.0
+The Mediterranean Pizza,Spinach,90.0
+The Mediterranean Pizza,Artichokes,60.0
+The Mediterranean Pizza,Kalamata Olives,30.0
+The Mediterranean Pizza,Sun-dried Tomatoes,30.0
+The Mediterranean Pizza,Feta Cheese,60.0
+The Mediterranean Pizza,Plum Tomatoes,120.0
+The Mediterranean Pizza,Red Onions,120.0
+The Mexicana Pizza,Tomatoes,510.0
+The Mexicana Pizza,Red Peppers,255.0
+The Mexicana Pizza,Jalapeno Peppers,255.0
+The Mexicana Pizza,Red Onions,1020.0
+The Mexicana Pizza,Cilantro,255.0
+The Mexicana Pizza,Corn,1700.0
+The Mexicana Pizza,Chipotle Sauce,510.0
+The Mexicana Pizza,Garlic,255.0
+The Mexicana Pizza,Tomatoes,180.0
+The Mexicana Pizza,Red Peppers,90.0
+The Mexicana Pizza,Jalapeno Peppers,90.0
+The Mexicana Pizza,Red Onions,360.0
+The Mexicana Pizza,Cilantro,90.0
+The Mexicana Pizza,Corn,630.0
+The Mexicana Pizza,Chipotle Sauce,180.0
+The Mexicana Pizza,Garlic,90.0
+The Mexicana Pizza,Tomatoes,30.0
+The Mexicana Pizza,Red Peppers,15.0
+The Mexicana Pizza,Jalapeno Peppers,15.0
+The Mexicana Pizza,Red Onions,60.0
+The Mexicana Pizza,Cilantro,15.0
+The Mexicana Pizza,Corn,90.0
+The Mexicana Pizza,Chipotle Sauce,30.0
+The Mexicana Pizza,Garlic,15.0
+The Napolitana Pizza,Tomatoes,330.0
+The Napolitana Pizza,Anchovies,440.0
+The Napolitana Pizza,Green Olives,165.0
+The Napolitana Pizza,Red Onions,660.0
+The Napolitana Pizza,Garlic,165.0
+The Napolitana Pizza,Tomatoes,160.0
+The Napolitana Pizza,Anchovies,240.0
+The Napolitana Pizza,Green Olives,80.0
+The Napolitana Pizza,Red Onions,320.0
+The Napolitana Pizza,Garlic,80.0
+The Napolitana Pizza,Tomatoes,90.0
+The Napolitana Pizza,Anchovies,135.0
+The Napolitana Pizza,Green Olives,45.0
+The Napolitana Pizza,Red Onions,180.0
+The Napolitana Pizza,Garlic,45.0
+"The Pepperoni, Mushroom, and Peppers Pizza",Pepperoni,480.0
+"The Pepperoni, Mushroom, and Peppers Pizza",Mushrooms,480.0
+"The Pepperoni, Mushroom, and Peppers Pizza",Green Peppers,160.0
+"The Pepperoni, Mushroom, and Peppers Pizza",Pepperoni,320.0
+"The Pepperoni, Mushroom, and Peppers Pizza",Mushrooms,320.0
+"The Pepperoni, Mushroom, and Peppers Pizza",Green Peppers,120.0
+"The Pepperoni, Mushroom, and Peppers Pizza",Pepperoni,220.0
+"The Pepperoni, Mushroom, and Peppers Pizza",Mushrooms,220.0
+"The Pepperoni, Mushroom, and Peppers Pizza",Green Peppers,220.0
+The Pepperoni Pizza,Mozzarella Cheese,420.0
+The Pepperoni Pizza,Pepperoni,840.0
+The Pepperoni Pizza,Mozzarella Cheese,360.0
+The Pepperoni Pizza,Pepperoni,720.0
+The Pepperoni Pizza,Mozzarella Cheese,150.0
+The Pepperoni Pizza,Pepperoni,300.0
+The Pepper Salami Pizza,Genoa Salami,1260.0
+The Pepper Salami Pizza,Capocollo,2100.0
+The Pepper Salami Pizza,Pepperoni,840.0
+The Pepper Salami Pizza,Tomatoes,420.0
+The Pepper Salami Pizza,Asiago Cheese,420.0
+The Pepper Salami Pizza,Garlic,210.0
+The Pepper Salami Pizza,Genoa Salami,480.0
+The Pepper Salami Pizza,Capocollo,800.0
+The Pepper Salami Pizza,Pepperoni,320.0
+The Pepper Salami Pizza,Tomatoes,160.0
+The Pepper Salami Pizza,Asiago Cheese,160.0
+The Pepper Salami Pizza,Garlic,80.0
+The Pepper Salami Pizza,Genoa Salami,180.0
+The Pepper Salami Pizza,Capocollo,300.0
+The Pepper Salami Pizza,Pepperoni,120.0
+The Pepper Salami Pizza,Tomatoes,60.0
+The Pepper Salami Pizza,Asiago Cheese,60.0
+The Pepper Salami Pizza,Garlic,30.0
+The Prosciutto and Arugula Pizza,Prosciutto di San Daniele,320.0
+The Prosciutto and Arugula Pizza,Arugula,120.0
+The Prosciutto and Arugula Pizza,Mozzarella Cheese,240.0
+The Prosciutto and Arugula Pizza,Prosciutto di San Daniele,240.0
+The Prosciutto and Arugula Pizza,Arugula,120.0
+The Prosciutto and Arugula Pizza,Mozzarella Cheese,240.0
+The Prosciutto and Arugula Pizza,Prosciutto di San Daniele,80.0
+The Prosciutto and Arugula Pizza,Arugula,40.0
+The Prosciutto and Arugula Pizza,Mozzarella Cheese,80.0
+The Sicilian Pizza,Coarse Sicilian Salami,1440.0
+The Sicilian Pizza,Tomatoes,360.0
+The Sicilian Pizza,Green Olives,180.0
+The Sicilian Pizza,Luganega Sausage,720.0
+The Sicilian Pizza,Onions,360.0
+The Sicilian Pizza,Garlic,180.0
+The Sicilian Pizza,Coarse Sicilian Salami,880.0
+The Sicilian Pizza,Tomatoes,220.0
+The Sicilian Pizza,Green Olives,110.0
+The Sicilian Pizza,Luganega Sausage,440.0
+The Sicilian Pizza,Onions,220.0
+The Sicilian Pizza,Garlic,110.0
+The Sicilian Pizza,Coarse Sicilian Salami,600.0
+The Sicilian Pizza,Tomatoes,150.0
+The Sicilian Pizza,Green Olives,75.0
+The Sicilian Pizza,Luganega Sausage,300.0
+The Sicilian Pizza,Onions,150.0
+The Sicilian Pizza,Garlic,75.0
+The Soppressata Pizza,Soppressata Salami,1200.0
+The Soppressata Pizza,Fontina Cheese,240.0
+The Soppressata Pizza,Mozzarella Cheese,240.0
+The Soppressata Pizza,Mushrooms,480.0
+The Soppressata Pizza,Garlic,120.0
+The Soppressata Pizza,Soppressata Salami,500.0
+The Soppressata Pizza,Fontina Cheese,100.0
+The Soppressata Pizza,Mozzarella Cheese,100.0
+The Soppressata Pizza,Mushrooms,200.0
+The Soppressata Pizza,Garlic,50.0
+The Soppressata Pizza,Soppressata Salami,300.0
+The Soppressata Pizza,Fontina Cheese,60.0
+The Soppressata Pizza,Mozzarella Cheese,60.0
+The Soppressata Pizza,Mushrooms,120.0
+The Soppressata Pizza,Garlic,30.0
+The Southwest Chicken Pizza,Chicken,3000.0
+The Southwest Chicken Pizza,Tomatoes,600.0
+The Southwest Chicken Pizza,Red Peppers,300.0
+The Southwest Chicken Pizza,Red Onions,1200.0
+The Southwest Chicken Pizza,Jalapeno Peppers,300.0
+The Southwest Chicken Pizza,Corn,2000.0
+The Southwest Chicken Pizza,Cilantro,300.0
+The Southwest Chicken Pizza,Chipotle Sauce,600.0
+The Southwest Chicken Pizza,Chicken,1000.0
+The Southwest Chicken Pizza,Tomatoes,200.0
+The Southwest Chicken Pizza,Red Peppers,100.0
+The Southwest Chicken Pizza,Red Onions,400.0
+The Southwest Chicken Pizza,Jalapeno Peppers,100.0
+The Southwest Chicken Pizza,Corn,700.0
+The Southwest Chicken Pizza,Cilantro,100.0
+The Southwest Chicken Pizza,Chipotle Sauce,200.0
+The Southwest Chicken Pizza,Chicken,350.0
+The Southwest Chicken Pizza,Tomatoes,70.0
+The Southwest Chicken Pizza,Red Peppers,35.0
+The Southwest Chicken Pizza,Red Onions,140.0
+The Southwest Chicken Pizza,Jalapeno Peppers,35.0
+The Southwest Chicken Pizza,Corn,210.0
+The Southwest Chicken Pizza,Cilantro,35.0
+The Southwest Chicken Pizza,Chipotle Sauce,70.0
+The Spicy Italian Pizza,Capocollo,3300.0
+The Spicy Italian Pizza,Tomatoes,660.0
+The Spicy Italian Pizza,Goat Cheese,1320.0
+The Spicy Italian Pizza,Artichokes,440.0
+The Spicy Italian Pizza,Peperoncini verdi,330.0
+The Spicy Italian Pizza,Garlic,330.0
+The Spicy Italian Pizza,Capocollo,800.0
+The Spicy Italian Pizza,Tomatoes,160.0
+The Spicy Italian Pizza,Goat Cheese,320.0
+The Spicy Italian Pizza,Artichokes,120.0
+The Spicy Italian Pizza,Peperoncini verdi,80.0
+The Spicy Italian Pizza,Garlic,80.0
+The Spicy Italian Pizza,Capocollo,400.0
+The Spicy Italian Pizza,Tomatoes,80.0
+The Spicy Italian Pizza,Goat Cheese,160.0
+The Spicy Italian Pizza,Artichokes,80.0
+The Spicy Italian Pizza,Peperoncini verdi,40.0
+The Spicy Italian Pizza,Garlic,40.0
+The Spinach Pesto Pizza,Spinach,270.0
+The Spinach Pesto Pizza,Artichokes,120.0
+The Spinach Pesto Pizza,Tomatoes,180.0
+The Spinach Pesto Pizza,Sun-dried Tomatoes,90.0
+The Spinach Pesto Pizza,Garlic,90.0
+The Spinach Pesto Pizza,Pesto Sauce,180.0
+The Spinach Pesto Pizza,Spinach,180.0
+The Spinach Pesto Pizza,Artichokes,90.0
+The Spinach Pesto Pizza,Tomatoes,120.0
+The Spinach Pesto Pizza,Sun-dried Tomatoes,60.0
+The Spinach Pesto Pizza,Garlic,60.0
+The Spinach Pesto Pizza,Pesto Sauce,120.0
+The Spinach Pesto Pizza,Spinach,120.0
+The Spinach Pesto Pizza,Artichokes,80.0
+The Spinach Pesto Pizza,Tomatoes,80.0
+The Spinach Pesto Pizza,Sun-dried Tomatoes,40.0
+The Spinach Pesto Pizza,Garlic,40.0
+The Spinach Pesto Pizza,Pesto Sauce,80.0
+The Spinach and Feta Pizza,Spinach,405.0
+The Spinach and Feta Pizza,Mushrooms,540.0
+The Spinach and Feta Pizza,Red Onions,540.0
+The Spinach and Feta Pizza,Feta Cheese,360.0
+The Spinach and Feta Pizza,Garlic,135.0
+The Spinach and Feta Pizza,Spinach,330.0
+The Spinach and Feta Pizza,Mushrooms,440.0
+The Spinach and Feta Pizza,Red Onions,440.0
+The Spinach and Feta Pizza,Feta Cheese,220.0
+The Spinach and Feta Pizza,Garlic,110.0
+The Spinach and Feta Pizza,Spinach,135.0
+The Spinach and Feta Pizza,Mushrooms,180.0
+The Spinach and Feta Pizza,Red Onions,180.0
+The Spinach and Feta Pizza,Feta Cheese,90.0
+The Spinach and Feta Pizza,Garlic,45.0
+The Spinach Supreme Pizza,Spinach,270.0
+The Spinach Supreme Pizza,Red Onions,360.0
+The Spinach Supreme Pizza,Pepperoni,360.0
+The Spinach Supreme Pizza,Tomatoes,180.0
+The Spinach Supreme Pizza,Artichokes,120.0
+The Spinach Supreme Pizza,Kalamata Olives,90.0
+The Spinach Supreme Pizza,Garlic,90.0
+The Spinach Supreme Pizza,Asiago Cheese,180.0
+The Spinach Supreme Pizza,Spinach,150.0
+The Spinach Supreme Pizza,Red Onions,200.0
+The Spinach Supreme Pizza,Pepperoni,200.0
+The Spinach Supreme Pizza,Tomatoes,100.0
+The Spinach Supreme Pizza,Artichokes,75.0
+The Spinach Supreme Pizza,Kalamata Olives,50.0
+The Spinach Supreme Pizza,Garlic,50.0
+The Spinach Supreme Pizza,Asiago Cheese,100.0
+The Spinach Supreme Pizza,Spinach,120.0
+The Spinach Supreme Pizza,Red Onions,160.0
+The Spinach Supreme Pizza,Pepperoni,160.0
+The Spinach Supreme Pizza,Tomatoes,80.0
+The Spinach Supreme Pizza,Artichokes,80.0
+The Spinach Supreme Pizza,Kalamata Olives,40.0
+The Spinach Supreme Pizza,Garlic,40.0
+The Spinach Supreme Pizza,Asiago Cheese,80.0
+The Thai Chicken Pizza,Chicken,4200.0
+The Thai Chicken Pizza,Pineapple,1260.0
+The Thai Chicken Pizza,Tomatoes,840.0
+The Thai Chicken Pizza,Red Peppers,420.0
+The Thai Chicken Pizza,Thai Sweet Chilli Sauce,840.0
+The Thai Chicken Pizza,Chicken,900.0
+The Thai Chicken Pizza,Pineapple,270.0
+The Thai Chicken Pizza,Tomatoes,180.0
+The Thai Chicken Pizza,Red Peppers,90.0
+The Thai Chicken Pizza,Thai Sweet Chilli Sauce,180.0
+The Thai Chicken Pizza,Chicken,450.0
+The Thai Chicken Pizza,Pineapple,135.0
+The Thai Chicken Pizza,Tomatoes,90.0
+The Thai Chicken Pizza,Red Peppers,45.0
+The Thai Chicken Pizza,Thai Sweet Chilli Sauce,90.0
+The Greek Pizza,Kalamata Olives,75.0
+The Greek Pizza,Feta Cheese,200.0
+The Greek Pizza,Tomatoes,150.0
+The Greek Pizza,Garlic,75.0
+The Greek Pizza,Beef Chuck Roast,500.0
+The Greek Pizza,Red Onions,300.0
+The Greek Pizza,Kalamata Olives,60.0
+The Greek Pizza,Feta Cheese,120.0
+The Greek Pizza,Tomatoes,120.0
+The Greek Pizza,Garlic,60.0
+The Greek Pizza,Beef Chuck Roast,420.0
+The Greek Pizza,Red Onions,240.0
+The Greek Pizza,Kalamata Olives,30.0
+The Greek Pizza,Feta Cheese,60.0
+The Greek Pizza,Tomatoes,60.0
+The Greek Pizza,Garlic,30.0
+The Greek Pizza,Beef Chuck Roast,300.0
+The Greek Pizza,Red Onions,120.0
+The Greek Pizza,Kalamata Olives,220.0
+The Greek Pizza,Feta Cheese,660.0
+The Greek Pizza,Tomatoes,440.0
+The Greek Pizza,Garlic,220.0
+The Greek Pizza,Beef Chuck Roast,1650.0
+The Greek Pizza,Red Onions,880.0
+The Greek Pizza,Kalamata Olives,25.0
+The Greek Pizza,Feta Cheese,80.0
+The Greek Pizza,Tomatoes,50.0
+The Greek Pizza,Garlic,25.0
+The Greek Pizza,Beef Chuck Roast,200.0
+The Greek Pizza,Red Onions,100.0
+The Vegetables + Vegetables Pizza,Mushrooms,480.0
+The Vegetables + Vegetables Pizza,Tomatoes,240.0
+The Vegetables + Vegetables Pizza,Red Peppers,120.0
+The Vegetables + Vegetables Pizza,Green Peppers,160.0
+The Vegetables + Vegetables Pizza,Red Onions,480.0
+The Vegetables + Vegetables Pizza,Zucchini,240.0
+The Vegetables + Vegetables Pizza,Spinach,360.0
+The Vegetables + Vegetables Pizza,Garlic,120.0
+The Vegetables + Vegetables Pizza,Mushrooms,480.0
+The Vegetables + Vegetables Pizza,Tomatoes,240.0
+The Vegetables + Vegetables Pizza,Red Peppers,120.0
+The Vegetables + Vegetables Pizza,Green Peppers,180.0
+The Vegetables + Vegetables Pizza,Red Onions,480.0
+The Vegetables + Vegetables Pizza,Zucchini,240.0
+The Vegetables + Vegetables Pizza,Spinach,360.0
+The Vegetables + Vegetables Pizza,Garlic,120.0
+The Vegetables + Vegetables Pizza,Mushrooms,180.0
+The Vegetables + Vegetables Pizza,Tomatoes,90.0
+The Vegetables + Vegetables Pizza,Red Peppers,45.0
+The Vegetables + Vegetables Pizza,Green Peppers,180.0
+The Vegetables + Vegetables Pizza,Red Onions,180.0
+The Vegetables + Vegetables Pizza,Zucchini,90.0
+The Vegetables + Vegetables Pizza,Spinach,135.0
+The Vegetables + Vegetables Pizza,Garlic,45.0
